@@ -7,6 +7,7 @@ Installing Pipenv:
 Cloning a repo that has a pipenv (pipfile):
 1. Go to the directory where you would like to clone the repo.
 ![](https://gyazo.com/ec711cfc1ca9878daa8b153320b5a7c9)
+![sd](gyazo.com/ec711cfc1ca9878daa8b153320b5a7c9)
 
 2. git clone 'project_name'
 ![](https://gyazo.com/f26a8d2df46270a2108f2f5341cd4a10)
